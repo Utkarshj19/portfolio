@@ -1,0 +1,64 @@
+/* Keep the demo player BELOW the visual, within the same left-hand grid column. */
+.detail-media-column {
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  min-width: 0;
+  gap: 0;
+}
+
+.detail-media-column > .detail-visual {
+  width: 100%;
+  min-height: 340px;
+  flex: none;
+}
+
+.detail-media-column .inline-demo-wrap {
+  position: static !important;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #e8e9df;
+  border-top: 1px solid #d8ded5;
+  overflow: hidden;
+}
+
+.inline-demo-heading {
+  padding: 12px 15px 9px;
+  color: #68736b;
+  font: 9px/1.4 "DM Mono", monospace;
+  letter-spacing: .11em;
+}
+
+.inline-demo-frame {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #20251f;
+}
+
+.detail-project .action-row [hidden] {
+  display: none !important;
+}
+
+.project-status-note {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 7px 10px;
+  background: #e8eee5;
+  color: #526b50;
+  font: 9px "DM Mono", monospace;
+  letter-spacing: .06em;
+}
+
+@media (max-width: 760px) {
+  .detail-project {
+    grid-template-columns: 1fr;
+  }
+  .detail-media-column > .detail-visual {
+    min-height: 280px;
+  }
+}

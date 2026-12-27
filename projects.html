@@ -1,28 +1,1304 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f2eb"><title>Projects — Utkarsh Jaiswal</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><div class="page-shell">
-<header class="nav"><a class="brand" href="index.html">UJ<span>.</span></a><button class="menu-toggle" aria-label="Toggle menu">☰</button><nav class="nav-links"><a href="index.html">Home</a><a class="active" href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="credentials.html">Credentials</a><a href="index.html#contact" class="nav-contact">Let’s talk ↗</a></nav></header>
-<main><section class="page-hero"><p class="eyebrow">SELECTED WORK / 2025—2026</p><h1>Projects &<br><em>things I’ve built.</em></h1><p>A collection of systems, client work, experiments and product features. Some are independent projects; others are substantial modules built as part of a larger platform.</p><div class="project-stats"><div><strong>06</strong><span>PROJECTS & MODULES</span></div><div><strong>04</strong><span>AREAS OF WORK</span></div><div><strong>28M+</strong><span>COMPANY RECORDS PROCESSED</span></div></div></section>
-<div class="filter-bar"><span>FILTER BY</span><button class="filter-btn active" data-filter="all">All work</button><button class="filter-btn" data-filter="ai">AI & data</button><button class="filter-btn" data-filter="backend">Backend</button><button class="filter-btn" data-filter="web">Web & commerce</button><button class="filter-btn" data-filter="module">Platform modules</button></div>
-<section class="project-list">
-<article class="detail-project" id="b2b" data-category="ai"><div class="detail-visual mini-green"><span class="visual-count">01 / AI & DATA</span><div class="project-visual-inner"><div class="mock-table"><div>COMPANY INTELLIGENCE <b>LIVE</b></div><p><i></i><i></i><i></i></p><p><i></i><i></i><i></i></p><p><i></i><i></i><i></i></p><strong>ICP FIT SCORE <em>92 / 100</em></strong></div></div></div><div class="detail-copy"><div class="detail-topline"><span>INDEPENDENT PROJECT</span><span>PYTHON · STREAMLIT · DUCKDB</span></div><h2>B2B Account Intelligence</h2><p class="detail-intro">An AI-powered research agent designed to identify, investigate and qualify potential B2B accounts.</p><div class="info-grid"><div><b>THE PROBLEM</b><p>Manual prospect research takes time and makes it difficult to consistently compare companies against a target customer profile.</p></div><div><b>WHAT I BUILT</b><p>A workflow that researches company websites, enriches company data, calculates ICP-fit scores and prepares personalised outreach drafts.</p></div><div><b>HOW IT WORKS</b><p>Firmographic data is queried with DuckDB; PyArrow supports large Parquet datasets; website content is gathered and LLM APIs help produce company insights.</p></div><div><b>MY CONTRIBUTION</b><p>Worked on the research workflow, data processing, scoring logic, LLM integration and Streamlit experience.</p></div></div><div class="outcome-strip"><strong>28M+</strong><span>company records available in the firmographic dataset processed with DuckDB and PyArrow.</span></div><div class="proof-box"><b>WHAT THIS SHOWCASES</b><p>Useful for AI engineer, Python developer, data analyst and backend roles: data pipelines, large dataset querying, web research, scoring logic, API orchestration and structured outputs.</p></div><div class="tag-row"><span>Python</span><span>Streamlit</span><span>DuckDB</span><span>PyArrow</span><span>Parquet</span><span>Gemini API</span><span>BeautifulSoup</span></div><button class="video-link" data-project="b2b">▶ Watch walkthrough <span>↗</span></button></div></article>
-
-<article class="detail-project" id="sitescout" data-category="ai"><div class="detail-visual mini-clay"><span class="visual-count">02 / WEBSITE INTELLIGENCE</span><div class="project-visual-inner"><div class="mock-audit"><small>WEBSITE AUDIT REPORT</small><b>93.8<sup>/100</sup></b><div class="audit-progress"></div><p>CRAWLED PAGES <strong>10</strong></p><p>SEO CHECKLIST <strong>COMPLETE</strong></p><p>REPORT <strong>GENERATED</strong></p></div></div></div><div class="detail-copy"><div class="detail-topline"><span>INDEPENDENT PROJECT</span><span>PYTHON · WEB CRAWLING · SEO</span></div><h2>SiteScout</h2><p class="detail-intro">A website intelligence platform that crawls websites, analyses SEO signals and turns findings into structured reports.</p><div class="info-grid"><div><b>THE PROBLEM</b><p>Website audits involve repetitive checks across pages, metadata, sitemap structure and content quality.</p></div><div><b>WHAT I BUILT</b><p>A Python-based crawler and analysis workflow for sitemap discovery, page auditing and report generation.</p></div><div><b>HOW IT WORKS</b><p>The crawler collects website information, runs structured checks and can use external LLM APIs for additional analysis and content insights.</p></div><div><b>MY CONTRIBUTION</b><p>Worked on crawling, SEO analysis, structured reporting, LLM API integration and debugging analysis quality.</p></div></div><div class="outcome-strip"><strong>93.8/100</strong><span>average checklist score across 10 pages in the project report dated 2 December 2026.</span></div><div class="proof-box"><b>WHAT THIS SHOWCASES</b><p>Useful for SEO analyst, technical SEO, QA and automation roles: structured checks, page-level analysis, issue identification, report generation and validation of generated insights.</p></div><div class="tag-row"><span>Python</span><span>Web Crawling</span><span>Sitemaps</span><span>SEO</span><span>LLM APIs</span></div><button class="video-link" data-project="sitescout">▶ Watch walkthrough <span>↗</span></button></div></article>
-
-<article class="detail-project" id="eyecapsule" data-category="backend"><div class="detail-visual mini-lilac"><span class="visual-count">03 / PRODUCTION PLATFORM</span><div class="project-visual-inner"><div class="mock-lms"><aside></aside><div><small>LEARNING DASHBOARD</small><b>Welcome back</b><p></p><p></p><p></p></div></div></div></div><div class="detail-copy"><div class="detail-topline"><span>PROFESSIONAL PROJECT · THE EYECAPSULE</span><span>PHP · MYSQL · WORDPRESS</span></div><h2>EyeCapsule Learning Platform</h2><p class="detail-intro">Backend development and platform maintenance for a learning management system serving ophthalmology learners.</p><div class="info-grid"><div><b>THE PROBLEM</b><p>The platform needed reliable user access, quiz workflows, backend data handling and payment-related integrations.</p></div><div><b>WHAT I BUILT</b><p>Custom WordPress plugin functionality and REST APIs for registration, JWT authentication, question retrieval, quiz submissions and access management.</p></div><div><b>HOW IT WORKS</b><p>WordPress and MySQL power the backend, with API endpoints consumed by the learning frontend. WooCommerce and Razorpay support commerce workflows.</p></div><div><b>MY CONTRIBUTION</b><p>Worked as Backend Lead Intern on APIs, database operations, LMS features, integrations, production debugging and deployment support.</p></div></div><div class="proof-box"><b>WHAT THIS SHOWCASES</b><p>Useful for backend, PHP, API and QA roles: authentication, database-backed workflows, API integration, payment troubleshooting, production debugging and end-to-end feature support.</p></div><div class="tag-row"><span>PHP</span><span>MySQL</span><span>REST APIs</span><span>JWT</span><span>WooCommerce</span><span>Razorpay</span><span>Cloudflare</span></div><div class="action-row"><a class="video-link external" href="https://lms.eyecapsule.com" target="_blank">Visit learning platform ↗</a><button class="video-link" data-project="eyecapsule">▶ Watch walkthrough</button></div></div></article>
-
-<article class="detail-project" id="qbank" data-category="module"><div class="detail-visual mini-cream"><span class="visual-count">04 / PLATFORM MODULE</span><div class="project-visual-inner"><div class="mock-quiz"><small>QUESTION BANK</small><b>Which of the following is correct?</b><i></i><i></i><i></i><i></i><div>SUBMIT ANSWER →</div></div></div></div><div class="detail-copy"><div class="detail-topline"><span>MODULE OF EYECAPSULE LMS</span><span>PHP · MYSQL · ACF · REST API</span></div><h2>Custom QBank & Quiz System</h2><p class="detail-intro">A question-bank and quiz workflow developed as part of the EyeCapsule learning platform — presented separately to explain the specific backend work.</p><div class="info-grid"><div><b>CORE FUNCTIONALITY</b><p>Structured MCQ storage, question retrieval, answer submission and explanation delivery.</p></div><div><b>BACKEND WORK</b><p>Custom plugin logic, ACF-backed question fields, API endpoints and user access checks.</p></div><div><b>DATA MODEL</b><p>Question records include question text, options, correct answer, explanation and marks.</p></div><div><b>MY CONTRIBUTION</b><p>Implemented and maintained the backend workflows and supported integration with the frontend experience.</p></div></div><div class="tag-row"><span>Custom WordPress Plugin</span><span>ACF</span><span>MySQL</span><span>REST API</span><span>MCQ Workflows</span></div></div></article>
-
-<article class="detail-project" id="brasique" data-category="web"><div class="detail-visual mini-clay"><span class="visual-count">05 / WEB & PRODUCT CATALOGUE</span><div class="project-visual-inner"><div class="mock-catalog"><div>BRASIQUE <small>COLLECTION / BRASSWARE</small></div><div class="catalog-circles"><i></i><i></i><i></i></div><b>Objects with a story.</b><small>ENQUIRE ABOUT BULK ORDERS ↗</small></div></div></div><div class="detail-copy"><div class="detail-topline"><span>WEB DEVELOPMENT · PRODUCT SHOWCASE</span><span>WORDPRESS · WOOCOMMERCE · CSS</span></div><h2>BRASIQUE — Brassware Catalogue</h2><p class="detail-intro">A catalogue-first website concept for a brassware business, designed to present products beautifully and generate bulk/B2B enquiries.</p><div class="info-grid"><div><b>PRODUCT DIRECTION</b><p>A museum-style product showcase rather than a conventional single-item checkout store.</p></div><div><b>WHAT I WORKED ON</b><p>Custom WordPress theme, product presentation, category browsing, catalogue layouts and enquiry-focused calls to action.</p></div><div><b>DESIGN APPROACH</b><p>Warm metallic palette, editorial product layouts and clear product details with enquiry as the primary conversion.</p></div><div><b>MY CONTRIBUTION</b><p>Website structure, theme implementation, styling and product catalogue experience.</p></div></div><div class="tag-row"><span>WordPress</span><span>WooCommerce</span><span>PHP</span><span>CSS</span><span>Product Catalogue</span><span>Hostinger</span></div></div></article>
-
-<article class="detail-project" id="wordpress" data-category="web"><div class="detail-visual mini-green"><span class="visual-count">06 / WEB DEVELOPMENT</span><div class="project-visual-inner"><div class="mock-web"><div></div><div></div><div></div><b>Responsive<br>web experiences.</b></div></div></div><div class="detail-copy"><div class="detail-topline"><span>CLIENT / INTERNSHIP WORK</span><span>HTML · CSS · JAVASCRIPT · WORDPRESS</span></div><h2>Website Development & Customisation</h2><p class="detail-intro">A collection of website implementation work from my web development internship and ongoing practice.</p><div class="info-grid"><div><b>WHAT I WORKED ON</b><p>WordPress websites, responsive layouts, theme and plugin configuration, UI fixes and website functionality.</p></div><div><b>MY CONTRIBUTION</b><p>Built and customised pages, worked with HTML, CSS and JavaScript, and supported testing and post-launch maintenance.</p></div></div><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>WordPress</span><span>Responsive Design</span></div></div></article>
-</section>
-<section class="project-capabilities"><p class="eyebrow">WHAT THESE PROJECTS DEMONSTRATE</p><h2>Skills applied across different kinds of work<span class="period">.</span></h2><div class="capability-grid">
-<div><span>01 / CODING</span><h3>Software & Web Development</h3><p>Programming fundamentals, frontend implementation, WordPress development, backend logic and REST API integration.</p></div>
-<div><span>02 / AI</span><h3>AI & Automation</h3><p>LLM API integration, AI agent workflows, prompt design, company research automation and generated-output review.</p></div>
-<div><span>03 / QUALITY</span><h3>QA & Testing</h3><p>Functional workflow checks, API testing, debugging, root-cause investigation, regression awareness and validating outputs.</p></div>
-<div><span>04 / DIGITAL</span><h3>SEO & Digital Marketing</h3><p>Website crawling, sitemap analysis, technical SEO checks, content insights, market research and structured reporting.</p></div>
-</div><p class="role-fit-note">Together, these projects show how I approach building software, connecting APIs and AI services, checking output quality, and improving website visibility.</p></section>
-<section class="skills-detail" id="skills"><p class="eyebrow">TOOLS BEHIND THE WORK</p><h2>Skills & technologies<span class="period">.</span></h2><div class="skills-detail-grid"><div><h3>Programming</h3><p>Python · Java · PHP · JavaScript · SQL</p></div><div><h3>AI & LLM Development</h3><p>AI Agents · LLM Integration · Prompt Engineering · Gemini API · Groq API · AI Workflows</p></div><div><h3>Backend & APIs</h3><p>REST APIs · API Integration · JWT Authentication · JSON · Backend Development</p></div><div><h3>Data & Databases</h3><p>MySQL · DuckDB · PyArrow · Parquet · Data Processing · Data Enrichment</p></div><div><h3>Web Technologies</h3><p>HTML · CSS · WordPress · Streamlit · BeautifulSoup</p></div><div><h3>Developer Tools & Concepts</h3><p>Git · GitHub · Postman · VS Code · OOP · SDLC · Debugging · Problem Solving</p></div></div></section>
-<section class="page-cta"><div><p class="eyebrow">HAVE A QUESTION ABOUT A PROJECT?</p><h2>Let’s talk through it.</h2></div><a class="button button-dark" href="index.html#contact">Get in touch ↗</a></section></main>
-<footer><span>© 2026 UTKARSH JAISWAL</span><span>BUILT WITH INTENTION.</span><a href="#">BACK TO TOP ↑</a></footer></div>
-<div class="video-modal" aria-hidden="true" role="dialog" aria-modal="true"><div class="modal-backdrop"></div><div class="modal-panel"><div class="modal-head"><div><p class="eyebrow">PROJECT WALKTHROUGH</p><h3 class="modal-title">Project video</h3></div><button class="modal-close" aria-label="Close">×</button></div><div class="video-frame"><div class="video-placeholder"><span class="play-symbol">▶</span><p>Add the Google Drive video ID in <code>drive-links.js</code>.</p></div><iframe title="Project walkthrough" allow="autoplay;fullscreen" allowfullscreen></iframe></div><p class="modal-foot">Playback uses Google Drive preview. <a class="drive-open" href="#" target="_blank">Open in Drive ↗</a></p></div></div>
-<script src="drive-links.js"></script><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#f5f2eb" name="theme-color"/>
+  <title>
+   Projects &mdash; Utkarsh Jaiswal
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="page-shell">
+   <header class="nav">
+    <a class="brand" href="index.html">
+     UJ
+     <span>
+      .
+     </span>
+    </a>
+    <button aria-label="Toggle menu" class="menu-toggle">
+     ☰
+    </button>
+    <nav class="nav-links">
+     <a href="index.html">
+      Home
+     </a>
+     <a class="active" href="projects.html">
+      Projects
+     </a>
+     <a href="experience.html">
+      Experience
+     </a>
+     <a href="credentials.html">
+      Credentials
+     </a>
+     <a class="nav-contact" href="index.html#contact">
+      Let&rsquo;s talk &nearrow;
+     </a>
+    </nav>
+   </header>
+   <main>
+    <section class="page-hero">
+     <p class="eyebrow">
+      SELECTED WORK / 2025&mdash;2026
+     </p>
+     <h1>
+      Projects &amp;
+      <br/>
+      <em>
+       things I&rsquo;ve built.
+      </em>
+     </h1>
+     <p>
+      Three featured projects, professional platform work and additional public repositories across AI, data, backend development, algorithms and web technologies.
+     </p>
+     <div class="project-stats">
+      <div>
+       <strong>
+        11
+       </strong>
+       <span>
+        PROJECTS &amp; MODULES
+       </span>
+      </div>
+      <div>
+       <strong>
+        05
+       </strong>
+       <span>
+        AREAS OF WORK
+       </span>
+      </div>
+      <div>
+       <strong>
+        28M+
+       </strong>
+       <span>
+        COMPANY RECORDS PROCESSED
+       </span>
+      </div>
+     </div>
+    </section>
+    <div class="filter-bar">
+     <span>
+      FILTER BY
+     </span>
+     <button class="filter-btn active" data-filter="all">
+      All work
+     </button>
+     <button class="filter-btn" data-filter="ai">
+      AI &amp; data
+     </button>
+     <button class="filter-btn" data-filter="backend">
+      Backend
+     </button>
+     <button class="filter-btn" data-filter="web">
+      Web &amp; commerce
+     </button>
+     <button class="filter-btn" data-filter="module">
+      Platform modules
+     </button>
+     <button class="filter-btn" data-filter="github">
+      GitHub projects
+     </button>
+    </div>
+    <section class="project-list">
+     <article class="detail-project" data-category="ai" id="sitescout">
+      <div class="detail-media-column">
+       <div class="detail-visual mini-clay">
+        <span class="visual-count">
+         01 / WEBSITE INTELLIGENCE
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-audit">
+          <small>
+           WEBSITE AUDIT REPORT
+          </small>
+          <b>
+           93.8
+           <sup>
+            /100
+           </sup>
+          </b>
+          <div class="audit-progress">
+          </div>
+          <p>
+           CRAWLED PAGES
+           <strong>
+            10
+           </strong>
+          </p>
+          <p>
+           SEO CHECKLIST
+           <strong>
+            COMPLETE
+           </strong>
+          </p>
+          <p>
+           REPORT
+           <strong>
+            GENERATED
+           </strong>
+          </p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="detail-copy">
+       <div class="detail-topline">
+        <span>
+         PENTHARA TECHNOLOGIES &middot; PROJECT DEMO
+        </span>
+        <span>
+         PYTHON &middot; WEB CRAWLING &middot; SEO
+        </span>
+       </div>
+       <h2>
+        SiteScout
+       </h2>
+       <p class="detail-intro">
+        A Python-based website intelligence workflow for crawling pages, discovering sitemaps, auditing SEO signals and producing structured website analysis reports.
+       </p>
+       <div class="info-grid">
+        <div>
+         <b>
+          THE PROBLEM
+         </b>
+         <p>
+          Website audits involve repetitive checks across pages, metadata, sitemap structure and content quality.
+         </p>
+        </div>
+        <div>
+         <b>
+          WHAT I BUILT
+         </b>
+         <p>
+          A Python-based crawler and analysis workflow for sitemap discovery, page auditing and report generation.
+         </p>
+        </div>
+        <div>
+         <b>
+          HOW IT WORKS
+         </b>
+         <p>
+          The crawler collects website information, runs structured checks and can use external LLM APIs for additional analysis and content insights.
+         </p>
+        </div>
+        <div>
+         <b>
+          MY CONTRIBUTION
+         </b>
+         <p>
+          Contributed to the crawler and site-analysis workflow, SEO checks, report generation, LLM-assisted analysis and debugging of analysis quality.
+         </p>
+        </div>
+       </div>
+       <div class="outcome-strip">
+        <strong>
+         93.8/100
+        </strong>
+        <span>
+         average checklist score across 10 pages in the project report dated 2 December 2026.
+        </span>
+       </div>
+       <div class="proof-box">
+        <b>
+         WHAT THIS SHOWCASES
+        </b>
+        <p>
+         Useful for SEO analyst, technical SEO, QA and automation roles: structured checks, page-level analysis, issue identification, report generation and validation of generated insights.
+        </p>
+       </div>
+       <div class="tag-row">
+        <span>
+         Python
+        </span>
+        <span>
+         Web Crawling
+        </span>
+        <span>
+         Sitemaps
+        </span>
+        <span>
+         SEO
+        </span>
+        <span>
+         LLM APIs
+        </span>
+       </div>
+       <div class="action-row">
+        <button class="video-link action-primary" data-inline-play="sitescout" type="button">
+         ▶ Watch demo
+        </button>
+        <a aria-disabled="true" class="video-link action-secondary external is-pending-resource" data-project-pdf="sitescout" href="#">
+         Documentation PDF &nearrow;
+        </a>
+        <a aria-disabled="true" class="video-link action-secondary external is-pending-resource" data-drive-folder="sitescout" href="#">
+         Project folder &nearrow;
+        </a>
+       </div>
+      </div>
+     </article>
+     <article class="detail-project" data-category="ai" id="b2b">
+      <div class="detail-media-column">
+       <div class="detail-visual mini-green">
+        <span class="visual-count">
+         02 / AI &amp; DATA
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-table">
+          <div>
+           COMPANY INTELLIGENCE
+           <b>
+            LIVE
+           </b>
+          </div>
+          <p>
+           <i>
+           </i>
+           <i>
+           </i>
+           <i>
+           </i>
+          </p>
+          <p>
+           <i>
+           </i>
+           <i>
+           </i>
+           <i>
+           </i>
+          </p>
+          <p>
+           <i>
+           </i>
+           <i>
+           </i>
+           <i>
+           </i>
+          </p>
+          <strong>
+           ICP FIT SCORE
+           <em>
+            92 / 100
+           </em>
+          </strong>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="detail-copy">
+       <div class="detail-topline">
+        <span>
+         PENTHARA TECHNOLOGIES &middot; PROJECT DEMO
+        </span>
+        <span>
+         PYTHON &middot; STREAMLIT &middot; DUCKDB
+        </span>
+       </div>
+       <h2>
+        B2B Account Intelligence
+       </h2>
+       <p class="detail-intro">
+        A B2B prospect research and qualification workflow that turns public company information into structured account intelligence, explainable fit scores and evidence-grounded outreach drafts.
+       </p>
+       <div class="info-grid">
+        <div>
+         <b>
+          THE PROBLEM
+         </b>
+         <p>
+          Manual prospect research takes time and makes it difficult to consistently compare companies against a target customer profile.
+         </p>
+        </div>
+        <div>
+         <b>
+          WHAT I BUILT
+         </b>
+         <p>
+          A workflow that researches company websites, enriches company data, calculates ICP-fit scores and prepares personalised outreach drafts.
+         </p>
+        </div>
+        <div>
+         <b>
+          HOW IT WORKS
+         </b>
+         <p>
+          Firmographic data is queried with DuckDB; PyArrow supports large Parquet datasets; website content is gathered and LLM APIs help produce company insights.
+         </p>
+        </div>
+        <div>
+         <b>
+          MY CONTRIBUTION
+         </b>
+         <p>
+          Contributed to the Python research pipeline, firmographic enrichment workflow, ICP scoring and qualification logic, LLM provider integration, evidence checks and Streamlit dashboard.
+         </p>
+        </div>
+       </div>
+       <div class="outcome-strip">
+        <strong>
+         28M+
+        </strong>
+        <span>
+         records in the local firmographics index, queried with DuckDB and supported by Parquet/PyArrow processing.
+        </span>
+       </div>
+       <div class="proof-box">
+        <b>
+         WHAT THIS SHOWCASES
+        </b>
+        <p>
+         Useful for AI engineer, Python developer, data analyst and backend roles: data pipelines, large dataset querying, web research, scoring logic, API orchestration and structured outputs.
+        </p>
+       </div>
+       <div class="tag-row">
+        <span>
+         Python
+        </span>
+        <span>
+         Streamlit
+        </span>
+        <span>
+         DuckDB
+        </span>
+        <span>
+         PyArrow
+        </span>
+        <span>
+         Parquet
+        </span>
+        <span>
+         Gemini API
+        </span>
+        <span>
+         BeautifulSoup
+        </span>
+       </div>
+       <div class="action-row">
+        <button class="video-link action-primary" data-inline-play="b2b" type="button">
+         ▶ Watch demo
+        </button>
+        <a aria-disabled="true" class="video-link action-secondary external is-pending-resource" data-project-pdf="b2b" href="#">
+         Documentation PDF &nearrow;
+        </a>
+        <a aria-disabled="true" class="video-link action-secondary external is-pending-resource" data-drive-folder="b2b" href="#">
+         Project folder &nearrow;
+        </a>
+       </div>
+      </div>
+     </article>
+     <article class="detail-project" data-category="backend" id="eyecapsule">
+      <div class="detail-visual mini-lilac">
+       <span class="visual-count">
+        03 / LEARNING PLATFORM
+       </span>
+       <div class="project-visual-inner">
+        <div class="mock-lms">
+         <aside>
+         </aside>
+         <div>
+          <small>
+           LEARNING DASHBOARD
+          </small>
+          <b>
+           Welcome back
+          </b>
+          <p>
+          </p>
+          <p>
+          </p>
+          <p>
+          </p>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="detail-copy">
+       <div class="detail-topline">
+        <span>
+         PROFESSIONAL PROJECT &middot; THE EYECAPSULE
+        </span>
+        <span>
+         PHP &middot; MYSQL &middot; WORDPRESS
+        </span>
+       </div>
+       <h2>
+        EyeCapsule Learning Platform
+       </h2>
+       <p class="detail-intro">
+        Backend development and platform maintenance for an ophthalmology learning platform, including authentication, quiz workflows, question-bank functionality and payment-related integrations.
+       </p>
+       <div class="info-grid">
+        <div>
+         <b>
+          THE PROBLEM
+         </b>
+         <p>
+          The platform needed reliable user access, quiz workflows, backend data handling and payment-related integrations.
+         </p>
+        </div>
+        <div>
+         <b>
+          WHAT I BUILT
+         </b>
+         <p>
+          Custom WordPress plugin functionality and REST APIs for registration, JWT authentication, question retrieval, quiz submissions and access management.
+         </p>
+        </div>
+        <div>
+         <b>
+          HOW IT WORKS
+         </b>
+         <p>
+          WordPress and MySQL power the backend, with API endpoints consumed by the learning frontend. WooCommerce and Razorpay support commerce workflows.
+         </p>
+        </div>
+        <div>
+         <b>
+          MY CONTRIBUTION
+         </b>
+         <p>
+          Worked as Backend Lead Intern on APIs, database operations, LMS features, integrations, production debugging and deployment support.
+         </p>
+        </div>
+       </div>
+       <div class="proof-box">
+        <b>
+         WHAT THIS SHOWCASES
+        </b>
+        <p>
+         Useful for backend, PHP, API and QA roles: authentication, database-backed workflows, API integration, payment troubleshooting, production debugging and end-to-end feature support.
+        </p>
+       </div>
+       <div class="tag-row">
+        <span>
+         PHP
+        </span>
+        <span>
+         MySQL
+        </span>
+        <span>
+         REST APIs
+        </span>
+        <span>
+         JWT
+        </span>
+        <span>
+         WooCommerce
+        </span>
+        <span>
+         Razorpay
+        </span>
+        <span>
+         Cloudflare
+        </span>
+       </div>
+       <div class="action-row">
+        <a class="video-link action-primary external" href="https://lms.eyecapsule.com" rel="noreferrer" target="_blank">
+         Visit live platform &nearrow;
+        </a>
+       </div>
+      </div>
+     </article>
+     <article class="detail-project" data-category="web" id="brasique">
+      <div class="detail-visual mini-clay">
+       <span class="visual-count">
+        04 / PRODUCT CATALOGUE
+       </span>
+       <div class="project-visual-inner">
+        <div class="mock-catalog">
+         <div>
+          BRASIQUE
+          <small>
+           COLLECTION / BRASSWARE
+          </small>
+         </div>
+         <div class="catalog-circles">
+          <i>
+          </i>
+          <i>
+          </i>
+          <i>
+          </i>
+         </div>
+         <b>
+          Objects with a story.
+         </b>
+         <small>
+          ENQUIRE ABOUT BULK ORDERS &nearrow;
+         </small>
+        </div>
+       </div>
+      </div>
+      <div class="detail-copy">
+       <div class="detail-topline">
+        <span>
+         IN PROGRESS &middot; STAGING BUILD
+        </span>
+        <span>
+         WORDPRESS &middot; WOOCOMMERCE &middot; CSS
+        </span>
+       </div>
+       <h2>
+        BRASIQUE &mdash; Brassware Catalogue
+       </h2>
+       <p class="project-status-note">
+        Currently in development &middot; Staging version
+       </p>
+       <p class="detail-intro">
+        An in-progress catalogue-first website for a brassware business, currently being developed and refined on a staging site. The direction is a museum-style product showcase designed to generate bulk and B2B enquiries.
+       </p>
+       <div class="info-grid">
+        <div>
+         <b>
+          PRODUCT DIRECTION
+         </b>
+         <p>
+          A museum-style product showcase rather than a conventional single-item checkout store.
+         </p>
+        </div>
+        <div>
+         <b>
+          WHAT I WORKED ON
+         </b>
+         <p>
+          Custom WordPress theme, product presentation, category browsing, catalogue layouts and enquiry-focused calls to action.
+         </p>
+        </div>
+        <div>
+         <b>
+          DESIGN APPROACH
+         </b>
+         <p>
+          Warm metallic palette, editorial product layouts and clear product details with enquiry as the primary conversion.
+         </p>
+        </div>
+        <div>
+         <b>
+          MY CONTRIBUTION
+         </b>
+         <p>
+          Website structure, theme implementation, styling and product catalogue experience.
+         </p>
+        </div>
+       </div>
+       <div class="tag-row">
+        <span>
+         WordPress
+        </span>
+        <span>
+         WooCommerce
+        </span>
+        <span>
+         PHP
+        </span>
+        <span>
+         CSS
+        </span>
+        <span>
+         Product Catalogue
+        </span>
+        <span>
+         Hostinger
+        </span>
+       </div>
+       <div class="action-row">
+        <a aria-disabled="true" class="video-link action-primary external is-pending-resource" data-project-site="brasique" href="#">
+         View staging site &nearrow;
+        </a>
+       </div>
+      </div>
+     </article>
+    </section>
+    <section class="additional-github-work" id="github-projects">
+     <p class="eyebrow">
+      MORE PROJECTS / PUBLIC REPOSITORIES
+     </p>
+     <h2>
+      Other things I&rsquo;ve built
+      <span class="period">
+       .
+      </span>
+     </h2>
+     <p class="section-aside">
+      A selection of academic projects, experiments and earlier development work. Open the source code to explore implementation details.
+     </p>
+     <div class="project-list">
+      <article class="detail-project" data-category="github" id="career-expert">
+       <div class="detail-visual mini-lilac">
+        <span class="visual-count">
+         05 / ARTIFICIAL INTELLIGENCE
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-web">
+          <div>
+          </div>
+          <div>
+          </div>
+          <div>
+          </div>
+          <b>
+           AI-Based Career Recommendation Expert System
+          </b>
+         </div>
+        </div>
+       </div>
+       <div class="detail-copy">
+        <div class="detail-topline">
+         <span>
+          PUBLIC GITHUB REPOSITORY
+         </span>
+         <span>
+          Java 17 &middot; Swing &middot; SQLite &middot; JDBC &middot; First-Order Logic
+         </span>
+        </div>
+        <h2>
+         AI-Based Career Recommendation Expert System
+        </h2>
+        <p class="detail-intro">
+         A Java desktop expert system that turns student assessment inputs into explainable career recommendations using First-Order Logic, a knowledge base and forward chaining.
+        </p>
+        <div class="proof-box">
+         <b>
+          PROJECT FORMAT
+         </b>
+         <p>
+          Source code and repository documentation are available publicly on GitHub. This entry is presented as an additional project, separate from the three featured projects above.
+         </p>
+        </div>
+        <div class="tag-row">
+         <span>
+          Java 17
+         </span>
+         <span>
+          Swing
+         </span>
+         <span>
+          SQLite
+         </span>
+         <span>
+          JDBC
+         </span>
+         <span>
+          First-Order Logic
+         </span>
+        </div>
+        <div class="action-row">
+         <a class="video-link action-secondary external" href="https://github.com/Utkarshj19/AI-Based-Career-Recommendation-Expert-System" rel="noreferrer" target="_blank">
+          View source code &nearrow;
+         </a>
+         <a aria-disabled="true" class="video-link external is-pending-resource" data-project-pdf="career-expert" href="#">
+          Documentation PDF &nearrow;
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="detail-project" data-category="github" id="campusconnect">
+       <div class="detail-visual mini-green">
+        <span class="visual-count">
+         06 / WEB APPLICATION
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-web">
+          <div>
+          </div>
+          <div>
+          </div>
+          <div>
+          </div>
+          <b>
+           CampusConnect &ndash; College Event Management
+          </b>
+         </div>
+        </div>
+       </div>
+       <div class="detail-copy">
+        <div class="detail-topline">
+         <span>
+          PUBLIC GITHUB REPOSITORY
+         </span>
+         <span>
+          PHP &middot; MySQL &middot; HTML &middot; CSS &middot; JavaScript
+         </span>
+        </div>
+        <h2>
+         CampusConnect &ndash; College Event Management
+        </h2>
+        <p class="detail-intro">
+         A PHP and MySQL web application for college event discovery, student accounts, event registration, administration and feedback.
+        </p>
+        <div class="proof-box">
+         <b>
+          PROJECT FORMAT
+         </b>
+         <p>
+          Source code and repository documentation are available publicly on GitHub. This entry is presented as an additional project, separate from the three featured projects above.
+         </p>
+        </div>
+        <div class="tag-row">
+         <span>
+          PHP
+         </span>
+         <span>
+          MySQL
+         </span>
+         <span>
+          HTML
+         </span>
+         <span>
+          CSS
+         </span>
+         <span>
+          JavaScript
+         </span>
+        </div>
+        <div class="action-row">
+         <a class="video-link action-secondary external" href="https://github.com/Utkarshj19/CampusConnect" rel="noreferrer" target="_blank">
+          View source code &nearrow;
+         </a>
+         <a aria-disabled="true" class="video-link external is-pending-resource" data-project-pdf="campusconnect" href="#">
+          Documentation PDF &nearrow;
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="detail-project" data-category="github" id="air-quality">
+       <div class="detail-visual mini-cream">
+        <span class="visual-count">
+         07 / DATA ANALYTICS
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-web">
+          <div>
+          </div>
+          <div>
+          </div>
+          <div>
+          </div>
+          <b>
+           Urban Air Quality Analytics
+          </b>
+         </div>
+        </div>
+       </div>
+       <div class="detail-copy">
+        <div class="detail-topline">
+         <span>
+          PUBLIC GITHUB REPOSITORY
+         </span>
+         <span>
+          Python &middot; Streamlit &middot; Pandas &middot; NumPy &middot; Plotly &middot; SciPy
+         </span>
+        </div>
+        <h2>
+         Urban Air Quality Analytics
+        </h2>
+        <p class="detail-intro">
+         A Streamlit analytics dashboard for exploring AQI patterns, comparing cities, analysing pollutant and weather relationships, and running statistical tests.
+        </p>
+        <div class="proof-box">
+         <b>
+          PROJECT FORMAT
+         </b>
+         <p>
+          Source code and repository documentation are available publicly on GitHub. This entry is presented as an additional project, separate from the three featured projects above.
+         </p>
+        </div>
+        <div class="tag-row">
+         <span>
+          Python
+         </span>
+         <span>
+          Streamlit
+         </span>
+         <span>
+          Pandas
+         </span>
+         <span>
+          NumPy
+         </span>
+         <span>
+          Plotly
+         </span>
+         <span>
+          SciPy
+         </span>
+        </div>
+        <div class="action-row">
+         <a class="video-link action-secondary external" href="https://github.com/Utkarshj19/Urban-Air-Quality-Analytics" rel="noreferrer" target="_blank">
+          View source code &nearrow;
+         </a>
+         <a aria-disabled="true" class="video-link external is-pending-resource" data-project-pdf="air-quality" href="#">
+          Documentation PDF &nearrow;
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="detail-project" data-category="github" id="smart-navigation">
+       <div class="detail-visual mini-clay">
+        <span class="visual-count">
+         08 / ALGORITHMS
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-web">
+          <div>
+          </div>
+          <div>
+          </div>
+          <div>
+          </div>
+          <b>
+           Smart Navigation System
+          </b>
+         </div>
+        </div>
+       </div>
+       <div class="detail-copy">
+        <div class="detail-topline">
+         <span>
+          PUBLIC GITHUB REPOSITORY
+         </span>
+         <span>
+          JavaScript &middot; HTML &middot; CSS &middot; Graph Algorithms
+         </span>
+        </div>
+        <h2>
+         Smart Navigation System
+        </h2>
+        <p class="detail-intro">
+         An interactive browser-based visualizer demonstrating how graph traversal and pathfinding algorithms find routes between locations.
+        </p>
+        <div class="proof-box">
+         <b>
+          PROJECT FORMAT
+         </b>
+         <p>
+          Source code and repository documentation are available publicly on GitHub. This entry is presented as an additional project, separate from the three featured projects above.
+         </p>
+        </div>
+        <div class="tag-row">
+         <span>
+          JavaScript
+         </span>
+         <span>
+          HTML
+         </span>
+         <span>
+          CSS
+         </span>
+         <span>
+          Graph Algorithms
+         </span>
+        </div>
+        <div class="action-row">
+         <a class="video-link action-secondary external" href="https://github.com/Utkarshj19/Smart-Navigation-System" rel="noreferrer" target="_blank">
+          View source code &nearrow;
+         </a>
+         <a aria-disabled="true" class="video-link external is-pending-resource" data-project-pdf="smart-navigation" href="#">
+          Documentation PDF &nearrow;
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="detail-project" data-category="github" id="multi-client-chat">
+       <div class="detail-visual mini-green">
+        <span class="visual-count">
+         09 / COMPUTER NETWORKS
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-web">
+          <div>
+          </div>
+          <div>
+          </div>
+          <div>
+          </div>
+          <b>
+           Multi-Client Chat with UDP File Transfer
+          </b>
+         </div>
+        </div>
+       </div>
+       <div class="detail-copy">
+        <div class="detail-topline">
+         <span>
+          PUBLIC GITHUB REPOSITORY
+         </span>
+         <span>
+          C &middot; TCP/IP &middot; UDP &middot; Winsock &middot; Wireshark
+         </span>
+        </div>
+        <h2>
+         Multi-Client Chat with UDP File Transfer
+        </h2>
+        <p class="detail-intro">
+         A multi-client TCP chat application with reliable UDP file transfer using the Stop-and-Wait protocol, implemented with Winsock and supported by Wireshark analysis.
+        </p>
+        <div class="proof-box">
+         <b>
+          PROJECT FORMAT
+         </b>
+         <p>
+          Source code and repository documentation are available publicly on GitHub. This entry is presented as an additional project, separate from the three featured projects above.
+         </p>
+        </div>
+        <div class="tag-row">
+         <span>
+          C
+         </span>
+         <span>
+          TCP/IP
+         </span>
+         <span>
+          UDP
+         </span>
+         <span>
+          Winsock
+         </span>
+         <span>
+          Wireshark
+         </span>
+        </div>
+        <div class="action-row">
+         <a class="video-link action-secondary external" href="https://github.com/Utkarshj19/Multi-Client-Chat-with-UDP-File-Transfer" rel="noreferrer" target="_blank">
+          View source code &nearrow;
+         </a>
+         <a aria-disabled="true" class="video-link external is-pending-resource" data-project-pdf="multi-client-chat" href="#">
+          Documentation PDF &nearrow;
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="detail-project" data-category="github" id="campusbuddy">
+       <div class="detail-visual mini-lilac">
+        <span class="visual-count">
+         10 / AI CHATBOT
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-web">
+          <div>
+          </div>
+          <div>
+          </div>
+          <div>
+          </div>
+          <b>
+           Campusbuddy &ndash; Student AI Chatbot
+          </b>
+         </div>
+        </div>
+       </div>
+       <div class="detail-copy">
+        <div class="detail-topline">
+         <span>
+          PUBLIC GITHUB REPOSITORY
+         </span>
+         <span>
+          JavaScript &middot; Full-stack &middot; AI Chatbot
+         </span>
+        </div>
+        <h2>
+         Campusbuddy &ndash; Student AI Chatbot
+        </h2>
+        <p class="detail-intro">
+         A full-stack starter project for a college-focused AI chatbot with conversational memory, designed as a student-support concept.
+        </p>
+        <div class="proof-box">
+         <b>
+          PROJECT FORMAT
+         </b>
+         <p>
+          Source code and repository documentation are available publicly on GitHub. This entry is presented as an additional project, separate from the three featured projects above.
+         </p>
+        </div>
+        <div class="tag-row">
+         <span>
+          JavaScript
+         </span>
+         <span>
+          Full-stack
+         </span>
+         <span>
+          AI Chatbot
+         </span>
+        </div>
+        <div class="action-row">
+         <a class="video-link action-secondary external" href="https://github.com/Utkarshj19/Campusbuddy" rel="noreferrer" target="_blank">
+          View source code &nearrow;
+         </a>
+         <a aria-disabled="true" class="video-link external is-pending-resource" data-project-pdf="campusbuddy" href="#">
+          Documentation PDF &nearrow;
+         </a>
+        </div>
+       </div>
+      </article>
+      <article class="detail-project" data-category="github" id="car-prices">
+       <div class="detail-visual mini-cream">
+        <span class="visual-count">
+         11 / MACHINE LEARNING
+        </span>
+        <div class="project-visual-inner">
+         <div class="mock-web">
+          <div>
+          </div>
+          <div>
+          </div>
+          <div>
+          </div>
+          <b>
+           Used Car Price Prediction
+          </b>
+         </div>
+        </div>
+       </div>
+       <div class="detail-copy">
+        <div class="detail-topline">
+         <span>
+          PUBLIC GITHUB REPOSITORY
+         </span>
+         <span>
+          Python &middot; Pandas &middot; NumPy &middot; Scikit-learn &middot; Ridge Regression
+         </span>
+        </div>
+        <h2>
+         Used Car Price Prediction
+        </h2>
+        <p class="detail-intro">
+         A machine learning project that estimates used car prices with Ridge Regression, including data cleaning, feature engineering and model evaluation using RMSE.
+        </p>
+        <div class="proof-box">
+         <b>
+          PROJECT FORMAT
+         </b>
+         <p>
+          Source code and repository documentation are available publicly on GitHub. This entry is presented as an additional project, separate from the three featured projects above.
+         </p>
+        </div>
+        <div class="tag-row">
+         <span>
+          Python
+         </span>
+         <span>
+          Pandas
+         </span>
+         <span>
+          NumPy
+         </span>
+         <span>
+          Scikit-learn
+         </span>
+         <span>
+          Ridge Regression
+         </span>
+        </div>
+        <div class="action-row">
+         <a class="video-link action-secondary external" href="https://github.com/Utkarshj19/predicting-car-prices" rel="noreferrer" target="_blank">
+          View source code &nearrow;
+         </a>
+         <a aria-disabled="true" class="video-link external is-pending-resource" data-project-pdf="car-prices" href="#">
+          Documentation PDF &nearrow;
+         </a>
+        </div>
+       </div>
+      </article>
+     </div>
+    </section>
+    <section class="project-capabilities">
+     <p class="eyebrow">
+      WHAT THESE PROJECTS DEMONSTRATE
+     </p>
+     <h2>
+      Skills applied across different kinds of work
+      <span class="period">
+       .
+      </span>
+     </h2>
+     <div class="capability-grid">
+      <div>
+       <span>
+        01 / CODING
+       </span>
+       <h3>
+        Software &amp; Web Development
+       </h3>
+       <p>
+        Programming fundamentals, frontend implementation, WordPress development, backend logic and REST API integration.
+       </p>
+      </div>
+      <div>
+       <span>
+        02 / AI
+       </span>
+       <h3>
+        AI &amp; Automation
+       </h3>
+       <p>
+        LLM API integration, AI agent workflows, prompt design, company research automation and generated-output review.
+       </p>
+      </div>
+      <div>
+       <span>
+        03 / QUALITY
+       </span>
+       <h3>
+        QA &amp; Testing
+       </h3>
+       <p>
+        Functional workflow checks, API testing, debugging, root-cause investigation, regression awareness and validating outputs.
+       </p>
+      </div>
+      <div>
+       <span>
+        04 / DIGITAL
+       </span>
+       <h3>
+        SEO &amp; Digital Marketing
+       </h3>
+       <p>
+        Website crawling, sitemap analysis, technical SEO checks, content insights, market research and structured reporting.
+       </p>
+      </div>
+     </div>
+     <p class="role-fit-note">
+      Together, these projects show how I approach building software, connecting APIs and AI services, checking output quality, and improving website visibility.
+     </p>
+    </section>
+    <section class="skills-detail" id="skills">
+     <p class="eyebrow">
+      TOOLS BEHIND THE WORK
+     </p>
+     <h2>
+      Skills &amp; technologies
+      <span class="period">
+       .
+      </span>
+     </h2>
+     <div class="skills-detail-grid">
+      <div>
+       <h3>
+        Programming
+       </h3>
+       <p>
+        Python &middot; Java &middot; PHP &middot; JavaScript &middot; SQL
+       </p>
+      </div>
+      <div>
+       <h3>
+        AI &amp; LLM Development
+       </h3>
+       <p>
+        AI Agents &middot; LLM Integration &middot; Prompt Engineering &middot; Gemini API &middot; Groq API &middot; AI Workflows
+       </p>
+      </div>
+      <div>
+       <h3>
+        Backend &amp; APIs
+       </h3>
+       <p>
+        REST APIs &middot; API Integration &middot; JWT Authentication &middot; JSON &middot; Backend Development
+       </p>
+      </div>
+      <div>
+       <h3>
+        Data &amp; Databases
+       </h3>
+       <p>
+        MySQL &middot; DuckDB &middot; PyArrow &middot; Parquet &middot; Data Processing &middot; Data Enrichment
+       </p>
+      </div>
+      <div>
+       <h3>
+        Web Technologies
+       </h3>
+       <p>
+        HTML &middot; CSS &middot; WordPress &middot; Streamlit &middot; BeautifulSoup
+       </p>
+      </div>
+      <div>
+       <h3>
+        Developer Tools &amp; Concepts
+       </h3>
+       <p>
+        Git &middot; GitHub &middot; Postman &middot; VS Code &middot; OOP &middot; SDLC &middot; Debugging &middot; Problem Solving
+       </p>
+      </div>
+     </div>
+    </section>
+    <section class="page-cta">
+     <div>
+      <p class="eyebrow">
+       HAVE A QUESTION ABOUT A PROJECT?
+      </p>
+      <h2>
+       Let&rsquo;s talk through it.
+      </h2>
+     </div>
+     <a class="button button-dark" href="index.html#contact">
+      Get in touch &nearrow;
+     </a>
+    </section>
+   </main>
+   <footer>
+    <span>
+     &copy; 2026 UTKARSH JAISWAL
+    </span>
+    <span>
+     BUILT WITH INTENTION.
+    </span>
+    <a href="#">
+     BACK TO TOP &uarr;
+    </a>
+   </footer>
+  </div>
+  <div aria-hidden="true" aria-modal="true" class="video-modal" role="dialog">
+   <div class="modal-backdrop">
+   </div>
+   <div class="modal-panel">
+    <div class="modal-head">
+     <div>
+      <p class="eyebrow">
+       PROJECT WALKTHROUGH
+      </p>
+      <h3 class="modal-title">
+       Project video
+      </h3>
+     </div>
+     <button aria-label="Close" class="modal-close">
+      &times;
+     </button>
+    </div>
+    <div class="video-frame">
+     <div class="video-placeholder">
+      <span class="play-symbol">
+       ▶
+      </span>
+      <p>
+       Add the Google Drive video ID in
+       <code>
+        drive-links.js
+       </code>
+       .
+      </p>
+     </div>
+     <iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" referrerpolicy="strict-origin-when-cross-origin" title="Project demonstration video">
+     </iframe>
+    </div>
+    <p class="modal-foot">
+     Want to view the original file?
+     <a class="drive-open" href="#" rel="noreferrer" target="_blank">
+      Open in Google Drive &nearrow;
+     </a>
+    </p>
+   </div>
+  </div>
+  <script src="drive-links.js">
+  </script>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
